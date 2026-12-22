@@ -6,6 +6,7 @@ import {
   faPaintBrush,
   faEnvelope,
   faCircleChevronRight,
+  faDownload,
 } from "@fortawesome/free-solid-svg-icons";
 
 import Image from "next/image";
@@ -31,6 +32,13 @@ export default async function Home() {
     sort: "-sortDate",
   });
 
+  // TES LOADING 
+  // await new Promise((resolve) => {
+  //   setTimeout(() => {
+  //     resolve("intentional delay");
+  //   }, 2000);
+  // });
+
   return (
     <div className="max-w-5xl 2xl:max-w-7xl flex-col items-center justify-center flex gap-6 p-3 pb-10 pt-7  flex-auto w-full">
       <SectionTitle title="About Me"></SectionTitle>
@@ -43,6 +51,22 @@ export default async function Home() {
             height={175}
             className="flex-none"
           />
+          <button className=" md:block mt-4 group relative  bg-radial rounded-lg from-[#E196EB] from-0% to-[#C5EDF7] to-120%  w-full">
+          <Link href={"https://drive.google.com/file/d/1b6b-Tc8vzrfUhBcdg0fEMq3MQ7BlrRiI/view?usp=sharing"} rel="noopener noreferrer" target="_blank">
+            <div className="absolute inset-0 bg-radial from-[#E196EB] from-0% to-[#C5EDF7] to-90% opacity-0 rounded-lg transition-opacity duration-300 ease-in-out group-hover:opacity-100" />
+            <div className="relative z-10 flex items-center gap-1 py-2 px-4 justify-center">
+              {" "}
+              <FontAwesomeIcon
+                icon={faDownload}
+                className="text-white"
+              />
+              <span className="text-white font-semibold font-ssh">
+                {" "}
+                Download CV{" "}
+              </span>
+            </div>
+          </Link>
+        </button>
         </div>
         <div className="flex flex-col w-full">
           <p className="text-sm">
@@ -63,14 +87,21 @@ export default async function Home() {
               <Tag text="PHP" img_src="/Logos/PHP.svg" logo_wide></Tag>
               <Tag text="Figma" img_src="/Logos/Figma2.svg"></Tag>
               <Tag text="MySQL" img_src="/Logos/MySQLL.png" logo_wide></Tag>
-              <Tag text="Typescript" img_src="/Logos/TypeScriptt.svg"></Tag>
+              <Tag text="TypeScript" img_src="/Logos/TypeScriptt.svg"></Tag>
               <Tag text="Vercel" img_src="/Logos/Vercel.svg"></Tag>
-              <Tag text="Javascript" img_src="/Logos/JavaScript.png"></Tag>
+              <Tag text="JavaScript" img_src="/Logos/JavaScript.png"></Tag>
               <Tag text="Tailwind" img_src="/Logos/Tailwind.svg"></Tag>
             </div>
           </div>
         </div>
       </div>
+
+      {/* <section class="reveal">
+  <div class="reveal-content">
+    <h2>Shipping notes</h2>
+    <p>This block fades and slides in once it is fully on screen.</p>
+  </div>
+</section> */}
 
       <SectionTitle title="Latest Projects"></SectionTitle>
       <ul className="grid grid-cols-2 lg:grid-cols-3 gap-3 w-full">
@@ -106,7 +137,7 @@ export default async function Home() {
           </div>
           <div className="flex flex-col gap-3">
             <span className="font-ssh text-sm font-medium">2025 & 2026</span>
-            <h3 className="font-light text-md">
+            <h3 className="font-light text-md" style={{ lineHeight: "120%" }}>
               E-Government IT Architecture Research
             </h3>
             <p className="text-xs">
@@ -154,7 +185,7 @@ export default async function Home() {
           </div>
           <div className="flex flex-col gap-3">
             <span className="font-ssh text-sm font-medium">2021 - 2023</span>
-            <h3 className="font-light text-md">
+            <h3 className="font-light text-md" style={{ lineHeight: "120%" }}>
               Graphic Design Staff in Campus Committees/Organizations
             </h3>
             <p className="text-xs">

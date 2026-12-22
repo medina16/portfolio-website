@@ -31,7 +31,7 @@ const sgeo = Special_Gothic_Expanded_One({
 
 export const metadata: Metadata = {
   title: "Medina Fitri Maulida | Web Dev & UI Design",
-  description: ".",
+  description: "Junior web developer and UI designer. IPB University graduate.",
 };
 
 export default function RootLayout({ children, modal }: {children: React.ReactNode, modal: React.ReactNode}) {
@@ -45,7 +45,7 @@ export default function RootLayout({ children, modal }: {children: React.ReactNo
         <div className="flex justify-center">
               <div className="flex flex-col flex-1 items-center justify-center w-full">
                 <main className="flex flex-1 w-full flex-col items-center ">
-                  <div className="relative flex flex-col items-center justify-center  bg-radial from-light-purple from-25% to-light-blue pt-28 pb-15 w-full overflow-hidden">
+                  <div className="relative flex flex-col items-center justify-center  bg-radial from-light-purple from-25% to-light-blue pt-28 pb-15 w-full overflow-hidden min-h-[40vh] md:min-h-[55vh]">
                     <Image
                       src="/Swirl.svg"
                       alt="Decorative"
@@ -67,28 +67,28 @@ export default function RootLayout({ children, modal }: {children: React.ReactNo
                         alt="Decorative"
                         width={150}
                         height={150}
-                        className="w-23 md:w-40"
+                        className="w-23 md:w-40 animate-fade-up"
                       />
                       <h1 className="text-white z-10 flex justify-center flex-col flex-none">
-                        <span className="inline-block  text-5xl/7 md:text-7xl ">
+                        <span className="animate-fade-up inline-block  text-5xl/7 md:text-7xl ">
                           Medina
                         </span>
-                        <span className="ml-6 md:ml-10 text-3xl md:text-5xl">
+                        <span className="animate-fade-up ml-6 md:ml-10 text-3xl md:text-5xl">
                           Fitri Maulida
                         </span>
                       </h1>
                     </div>
                     <div className="relative left-6 md:left-10 flex flex-row gap-3">
-                      <div className="font-ssh font-light border-2 border-white rounded-xl px-7 md:px-15 py-0.5 text-white">
+                      <div className="font-ssh font-light border-2 border-white rounded-xl px-7 md:px-15 py-0.5 text-white animate-fade-up">
                         Web Dev
                       </div>
-                      <div className="font-ssh font-light border-2 border-white rounded-xl px-7 md:px-15 py-0.5 text-white">
+                      <div className="font-ssh font-light border-2 border-white rounded-xl px-7 md:px-15 py-0.5 text-white animate-fade-up">
                         UI Design
                       </div>
                     </div>
                   </div>
         
-                  <div className="flex w-full justify-center xl:justify-between gap-20 ">
+                  <div className="min-h-[60vh] md:min-h-[45vh] flex w-full justify-center xl:justify-between gap-20 ">
                     <div className="p-1 2xl:max-w-55 w-full max-w-45 hidden xl:block">
                       <div className="bg-[url('/Patterns.svg')] z-[-999] bg-contain 2xl:bg-cover bg-repeat-y h-full w-auto"></div>
                     </div>

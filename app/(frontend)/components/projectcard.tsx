@@ -22,7 +22,7 @@ export default function ProjectCard({
 }: Props) {
   return (
     <div
-      className="md:flex-1 w-full h-full relative flex flex-col shadow-md bg-white rounded-md border-light-border border-1
+      className="md:flex-1 w-full h-full relative flex flex-col shadow-md bg-white rounded-lg border-light-border border-1
     transition duration-300 ease-in-out hover:scale-102 hover:shadow-xl"
     >
       <div className="rounded-t-xl border-b-1 border-light-border h-20 md:h-45">
@@ -31,7 +31,7 @@ export default function ProjectCard({
           alt="Thumbnail"
           width={310}
           height={180}
-          className="object-cover min-h-full h-auto max-h-full w-full"
+          className="object-cover min-h-full h-auto max-h-full w-full rounded-t-[10px]"
         />
       </div>
       <div className="py-4 px-3.5 flex flex-col gap-1">

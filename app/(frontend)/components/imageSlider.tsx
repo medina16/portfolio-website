@@ -45,7 +45,7 @@ return () => clearTimeout(timeOut);
   return (
     <div>
       <div className="relative overflow-hidden flex justify-center">
-  <div className="bg-black w-full max-w-[725px] aspect-[725/360] rounded-lg border-light-border border-1 overflow-hidden">
+  <div className="bg-white w-full max-w-[725px] aspect-[725/360] rounded-lg border-light-border border-1 overflow-hidden">
     <div
       className="flex flex-row w-full h-full"
       style={{ transform: `translateX(${-100 * currentImage}%)`, transition: "transform 300ms ease-in-out" }}
@@ -53,7 +53,7 @@ return () => clearTimeout(timeOut);
       {images.map((_, index) => (
         <div key={index} className="w-full h-full flex-shrink-0 relative">
           <Image
-            className="object-cover"
+            className="object-contain"
             src={images[index].url ?? "/"}
             fill
             sizes="(max-width: 725px) 100vw, 725px"
@@ -65,7 +65,7 @@ return () => clearTimeout(timeOut);
   </div>
 </div>
       <div className="pt-3 flex justify-center space-x-2 mt-3">
-        {images.map((_, index) => (
+        {images.length > 1 && images.map((_, index) => (
           <ImageDot
             key={index}
             active={index === currentImage}

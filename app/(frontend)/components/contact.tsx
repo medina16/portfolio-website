@@ -40,6 +40,11 @@ export default function ContactInfo(){
                       img_src="/Logos/LinkedIn.png"
                       link="https://www.linkedin.com/in/medina-fitri-m/"
                     ></Button>
+                    <Button
+                      text="GitHub"
+                      img_src="/Logos/GitHub.svg"
+                      link="https://github.com/medina16"
+                    ></Button>
                   </div>
                 </div>
               </div>
